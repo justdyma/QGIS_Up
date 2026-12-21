@@ -1,7 +1,7 @@
 {
-  "build": "20261221T142031Z",
-  "versione": "4.0.0",
-  "zip": "SuiteQGIS_4.0.0_r89.zip",
-  "sha256": "785d3c2d20b12cfdeb256b45f566dc87269a6c8959dbb9978f4fa94abc2cfd0e",
-  "nota": "r89: fase PV"
+  "build": "20261221T142942Z",
+  "versione": "5.0.0",
+  "zip": "SuiteQGIS_5.0.0_r1.zip",
+  "sha256": "bbbd3824f179936be7bf54c2fbfe1fc0a280dc78e2e8d54d87837047642a67d8",
+  "nota": "Suite 5.0 r1"
 }
