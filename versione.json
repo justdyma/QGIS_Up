@@ -1,7 +1,7 @@
 {
-  "build": "20261222T100611Z",
+  "build": "20261222T101112Z",
   "versione": "5.0.0",
-  "zip": "SuiteQGIS_5.0.0_r10.zip",
-  "sha256": "53839950f3def3bd86b850a70bd9d3d513839844f929d19de6cc1ca99c9a95a5",
-  "nota": "Suite 5.0 r10"
+  "zip": "SuiteQGIS_5.0.0_r11.zip",
+  "sha256": "af3b6e4bfaa1b239b8feb7ed03c7d5e98569ad25bba1b5767925d549308c3fc5",
+  "nota": "Suite 5.0 r11"
 }
